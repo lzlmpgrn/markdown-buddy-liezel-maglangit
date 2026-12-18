@@ -201,13 +201,21 @@ The following verification activities were completed:
 
 ## 6. Verification Evidence
 
-The following screenshots provide supporting evidence:
+The following outputs were reviewed during
+the verification process:
 
-- GitHub README preview.
+- GitHub README preview to validate Markdown
+  formatting and readability.
 - Google Sheets revenue calculations.
-- RStudio dataset and calculated results.
+- RStudio synthetic sales dataset.
+- RStudio calculated revenue results.
 - RStudio monthly sales revenue bar chart.
 - Successfully generated R Markdown HTML report.
+- Manual calculator spot-checks.
+
+The results were consistent across Google Sheets,
+RStudio, and manual verification. No discrepancies
+were identified in the final calculations.
 
 ## 7. Changes Made to AI-Generated Content
 
@@ -334,4 +342,95 @@ pattern:
 2. Independent cross-check using RStudio.
 3. Manual self spot-check using a calculator
    and the original dataset.
+
+## 12. Additional AI Prompts and Refinement Log
+
+**AI Tool:** ChatGPT (GPT-6.2)
+
+**Date:** December 18, 2026
+
+### Prompt: "can you review the zipe file i sent"
+
+**Key AI Response:**
+Reviewed the existing README documentation and
+identified that installation instructions were
+already included under Required R Packages.
+
+**Action Taken:**
+Retained the existing installation instructions
+and improved the section heading.
+
+### Prompt: "okay whats next"
+
+**Key AI Response:**
+Suggested completing the comparison with the
+dplyr GitHub README and documenting similarities,
+differences, and lessons learned.
+
+**Action Taken:**
+Reviewed the reference repository and added
+the comparison to Appendix.md.
+
+### Prompt: "re: step 4. review my existing script:"
+
+**Key AI Response:**
+Reviewed the submitted R script, including the
+synthetic dataset, revenue calculations,
+visualization, and AI Assistance Declaration.
+
+**Action Taken:**
+Retained the working R script and updated
+the declaration and verification comments.
+
+### Prompt: R Markdown file submitted for review
+
+**Key AI Response:**
+Suggested clearer Purpose, Inputs, and Outputs
+headings, adding knitr to the requirements,
+and improving the verification statement
+and AI Assistance Disclosure.
+
+**Action Taken:**
+Updated the R Markdown documentation and
+successfully knitted the report into HTML.
+
+### Prompt: Final ZIP file submitted for review
+
+**Key AI Response:**
+Identified a missing README declaration,
+duplicate AI disclosure, missing screenshot
+evidence, Reflection declaration placement,
+and an incomplete AI prompt log.
+
+**Action Taken:**
+Corrected the identified documentation issues
+and reviewed the final repository structure.
+
+### Prompt: "walk me through one by one"
+
+**Key AI Response:**
+Provided step-by-step instructions for
+correcting the remaining documentation issues.
+
+**Action Taken:**
+Reviewed and implemented the applicable
+corrections in GitHub.
+
+## 13. Final AI Use and Responsibility Statement
+
+AI assistance supported the documentation,
+R code generation, troubleshooting, formatting,
+and refinement of this project.
+
+The analysis results were independently checked
+using Google Sheets, RStudio, and manual
+calculator verification.
+
+I acknowledge that AI-generated outputs require
+human review and that verification does not
+replace compliance with academic AI usage rules.
+
+I am responsible for the accuracy and originality
+of my final submission.
+
 
