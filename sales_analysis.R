@@ -1,9 +1,14 @@
 # AI Assistance Declaration:
 # Tool: ChatGPT (GPT-6.2)
 # Date: December 18, 2026
-# Purpose: Documentation and formatting assistance
-# Prompts: See Appendix.md
-# Verification: To be completed after testing
+# Purpose: Documentation, Markdown formatting,
+# R code drafting assistance, and troubleshooting.
+# Prompts: See Appendix.md for the complete prompt log.
+# Verification: Google Sheets, RStudio, and manual
+# calculator spot-checks.
+# All final calculations were independently verified.
+# I am responsible for the accuracy and originality
+# of this work.
 
 # Project: Monthly Sales Revenue Analysis
 # Author: Liezel Maglangit
