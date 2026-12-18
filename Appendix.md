@@ -1,3 +1,12 @@
+**AI Assistance Declaration:** I used ChatGPT
+(GPT-6.2, December 18, 2026) for documentation
+drafting, Markdown formatting, project organization,
+R code generation assistance, and troubleshooting.
+The prompts, key responses, modifications, and
+verification methods are documented in this appendix.
+I am responsible for the accuracy, originality,
+and completeness of my submission.
+
 # Appendix - AI Assistance and Verification
 
 **Author:** Liezel Maglangit  
@@ -63,6 +72,66 @@ Write all script for 4-6.
 **Response Summary:**
 
 ChatGPT provided additional R syntax for calculating average revenue, identifying the highest and lowest revenue, and creating a monthly sales visualization.
+
+### Prompt 6: RStudio Execution Assistance
+
+**Prompt:**
+
+I don't see the run button.
+
+**Response Summary:**
+
+ChatGPT provided guidance on executing R code
+using the RStudio interface.
+
+### Prompt 7: Troubleshooting
+
+**Prompt:**
+
+Check this.
+
+**Response Summary:**
+
+Screenshots of RStudio were provided to ChatGPT
+to identify execution errors and suggest corrections,
+including a missing closing parenthesis and an
+undefined sales_plot object.
+
+### Prompt 8: README Revision
+
+**Prompt:**
+
+Can you rewrite all README.md including all that?
+
+**Response Summary:**
+
+ChatGPT assisted with revising the README to include
+project documentation, analysis results, verification
+methods, and AI assistance disclosure.
+
+### Prompt 9: Assignment Compliance Review
+
+**Prompt:**
+
+Review files if all compliant.
+
+**Response Summary:**
+
+ChatGPT reviewed the submitted ZIP file and identified
+areas requiring improvement, particularly AI attribution,
+documentation completeness, and verification evidence.
+
+### Prompt 10: Documentation Refinement
+
+**Prompt:**
+
+Guide me step by step for the update.
+Starting from the appendix.
+
+**Response Summary:**
+
+ChatGPT provided instructions for improving the
+appendix and documenting AI assistance accurately.
 
 ## 3. Troubleshooting and Corrections
 
@@ -156,3 +225,29 @@ AI was used as a supporting tool for documentation, formatting, programming assi
 The author reviewed and tested the suggested code, verified the numerical results using Google Sheets, and reviewed the generated documentation.
 
 The author accepts responsibility for the accuracy, originality, and completeness of the final submission.
+
+## 9. Reconstructed Initial Markdown Outline
+
+The initial project documentation structure
+was organized around the following sections:
+
+- Project Title
+- Project Overview
+- Project Objectives
+- Dataset Description
+- Requirements
+- Installation Instructions
+- Usage Instructions
+- R Code Examples
+- Expected Outputs
+- Analysis Results
+- Verification Methods
+- Limitations
+- Conclusion
+- References
+- Author Information
+- AI Assistance Disclosure
+
+The outline was refined during project development
+to improve organization, readability, and
+reproducibility.
