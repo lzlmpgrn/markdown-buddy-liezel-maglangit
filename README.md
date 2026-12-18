@@ -54,7 +54,7 @@ The project uses a synthetic sales dataset covering January to June. No actual c
 - ChatGPT
 - Markdown
 
-## Required R Packages
+## Installation and Required R Packages
 
 The following R packages are used in this project:
 
