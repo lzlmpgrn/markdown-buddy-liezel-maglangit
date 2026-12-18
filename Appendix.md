@@ -251,3 +251,87 @@ was organized around the following sections:
 The outline was refined during project development
 to improve organization, readability, and
 reproducibility.
+
+## 10. Comparison with an Existing GitHub README
+
+**Reference Project:** dplyr
+
+**Repository:** https://github.com/tidyverse/dplyr
+
+**Date Reviewed:** December 18, 2026
+
+### Similarities
+
+- Both READMEs include an overview explaining
+  the purpose of the project.
+- Both provide package installation instructions.
+- Both use formatted R code blocks.
+- Both use Markdown headings, bullet points,
+  and hyperlinks to organize information.
+
+### Differences
+
+- The dplyr README focuses on an R package
+  for data manipulation, while my README
+  focuses on monthly sales revenue analysis.
+- My README includes a synthetic dataset,
+  analysis results, and verification methods.
+- The dplyr README includes technical
+  documentation and development instructions.
+- My project includes academic reflection
+  and AI assistance disclosure.
+
+### Lessons Learned
+
+Reviewing the dplyr README helped me understand
+how clear headings, installation instructions,
+and formatted code blocks improve documentation.
+I also confirmed that my README follows similar
+documentation practices and provides the
+information needed to reproduce my analysis.
+
+## 11. Manual Calculator Verification
+
+To ensure the accuracy of the analysis, I performed
+a manual calculator spot-check in addition to the
+Google Sheets and RStudio calculations.
+
+### Total Revenue
+
+12,000 + 15,000 + 13,500 + 17,000 + 19,500
++ 21,000 = 98,000
+
+### Average Monthly Revenue
+
+98,000 / 6 = 16,333.33 (rounded to two decimal places)
+
+### Highest Monthly Revenue
+
+June = 21,000.00
+
+### Lowest Monthly Revenue
+
+January = 12,000.00
+
+### Final Verification Results
+
+| Calculation | Google Sheets | RStudio | Manual Check |
+|---|---:|---:|---:|
+| Total Revenue | 98,000.00 | 98,000.00 | 98,000.00 |
+| Average Revenue | 16,333.33 | 16,333.33 | 16,333.33 |
+| Highest Revenue | 21,000.00 | 21,000.00 | 21,000.00 |
+| Lowest Revenue | 12,000.00 | 12,000.00 | 12,000.00 |
+
+### Verification Conclusion
+
+All four results were consistent across Google
+Sheets, RStudio, and manual verification.
+
+This process followed the required verification
+pattern:
+
+1. Primary calculation in Google Sheets.
+2. Independent cross-check using RStudio.
+3. Manual self spot-check using a calculator
+   and the original dataset.
+
