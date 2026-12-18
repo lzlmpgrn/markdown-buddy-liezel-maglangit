@@ -1,0 +1,127 @@
+---
+title: "Monthly Sales Revenue Analysis"
+author: "Liezel Maglangit"
+date: "2026-12-18"
+output: html_document
+---
+
+**AI Assistance Declaration:** ChatGPT (GPT-6.2, December 18, 2026) was used to assist with documentation, Markdown formatting, R syntax examples, and troubleshooting. Prompts and verification procedures are documented in Appendix.md.
+
+## Project Overview
+
+This project analyzes monthly sales revenue using R. It focuses on summarizing sales performance, identifying revenue trends, and presenting financial information through data visualization.
+
+This project was developed for BDA400 - Data Science Tools and Techniques, Assignment 1: Markdown Buddy.
+
+## Project Objectives
+
+- Analyze monthly sales revenue.
+- Identify the highest and lowest monthly revenue.
+- Present sales trends using a bar chart.
+- Demonstrate effective R Markdown documentation.
+- Verify results using Google Sheets and RStudio.
+
+## Dataset Description
+
+The project uses synthetic sales data covering January to June. No actual customer or confidential business information is included.
+
+| Variable | Data Type | Description |
+|---|---|---|
+| Month | Character | Month of sales |
+| Revenue | Numeric | Monthly sales revenue |
+
+## Requirements
+
+- R
+- RStudio or Posit Cloud
+- dplyr
+- ggplot2
+- rmarkdown
+
+## Methodology
+
+The analysis follows these steps:
+
+1. Load the required R packages.
+2. Create the synthetic sales dataset.
+3. Calculate total sales revenue.
+4. Calculate average monthly revenue.
+5. Identify the highest and lowest revenue.
+6. Create a monthly sales bar chart.
+7. Compare the results with Google Sheets.
+
+## R Script Documentation
+
+The analysis is performed using the existing sales_analysis.R script.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r load-script, include=FALSE}
+source("sales_analysis.R")
+```
+
+## Sales Dataset
+
+```{r dataset}
+knitr::kable(sales)
+```
+
+## Analysis Results
+
+The following results were generated in RStudio and compared with Google Sheets.
+
+| Description | Google Sheets | RStudio |
+|---|---:|---:|
+| Total Revenue | 98,000.00 | 98,000.00 |
+| Average Revenue | 16,333.33 | 16,333.33 |
+| Highest Revenue | 21,000.00 | 21,000.00 |
+| Lowest Revenue | 12,000.00 | 12,000.00 |
+
+## Sales Visualization
+
+The following bar chart presents monthly sales revenue in chronological order.
+
+```{r visualization, fig.width=8, fig.height=5}
+print(sales_plot)
+```
+
+## Interpretation of Results
+
+The sales data shows an overall upward trend from January to June, with a temporary decrease in March.
+
+June recorded the highest revenue, while January recorded the lowest revenue.
+
+## Verification Methods
+
+- Primary calculations were performed in Google Sheets.
+- Results were cross-checked using RStudio.
+- All four calculated values matched across both platforms.
+- The bar chart was visually inspected in RStudio.
+- A manual spot-check was performed using a calculator
+  to verify the total and average revenue. The highest
+  and lowest revenue amounts were also manually checked
+  against the original dataset. All results matched.
+
+## Limitations
+
+- The dataset is synthetic.
+- The analysis covers only six months.
+- The results do not represent actual business performance.
+
+## Conclusion
+
+The project demonstrates how R can be used to summarize and visualize monthly sales revenue. R Markdown provides an organized and reproducible way to document the analysis and present its results.
+
+## AI Assistance Disclosure
+
+AI assistance was used for:
+
+- Documentation structure and organization.
+- Markdown formatting and syntax.
+- R syntax examples.
+- Troubleshooting errors.
+- Documentation of verification procedures.
+
+The author is responsible for reviewing the content, independently verifying the calculations, and ensuring compliance with the assignment requirements.
