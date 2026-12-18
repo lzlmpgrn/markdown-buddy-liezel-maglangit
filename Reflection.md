@@ -7,7 +7,13 @@
 
 ## AI Assistance Declaration
 
-I used ChatGPT (GPT-6.2, December 18, 2026) to assist with documentation drafting, Markdown formatting, R syntax examples, and troubleshooting. The AI prompts and responses are documented in Appendix.md. I independently verified the numerical results using Google Sheets and RStudio.
+**AI Assistance Declaration:** I used ChatGPT
+to assist with documentation, Markdown formatting,
+R code generation, troubleshooting, and reflection
+organization. Details of the AI assistance are
+documented in [Appendix.md](Appendix.md).
+I reviewed the outputs and verified the analysis
+results independently.
 
 ## Experience Using AI
 
@@ -62,3 +68,7 @@ I reviewed the suggested content, tested the R code, and verified the calculatio
 Overall, this assignment improved my understanding of Markdown, GitHub, R programming, and data analysis documentation. As someone with an accounting background, I found the monthly sales revenue analysis relevant to my professional experience.
 
 I learned that combining AI assistance with independent verification can make documentation and analysis more efficient while maintaining accuracy and accountability. I plan to apply these skills to future academic and professional projects.
+
+All final calculations are done by myself.
+I am responsible for the accuracy and originality
+of this work.
