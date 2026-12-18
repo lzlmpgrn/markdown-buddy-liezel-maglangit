@@ -1,19 +1,28 @@
+**AI Assistance Declaration:** I used ChatGPT
+(GPT-6.2, December 18, 2026) for documentation,
+Markdown formatting, R code generation assistance,
+troubleshooting, and reflection organization.
+
+**Prompts used:** See [Appendix.md](Appendix.md)
+for the complete AI prompt log and key responses.
+
+**Verification:** Primary calculations were performed
+in Google Sheets, independently cross-checked in
+RStudio, and verified through manual calculator
+spot-checks.
+
+All final calculations are done by myself.
+I am responsible for the accuracy and originality
+of this work.
+
+---
+
 # Reflection on AI-Assisted Documentation
 
 **Author:** Liezel Maglangit  
 **Course:** BDA400 - Data Science Tools and Techniques  
 **Assignment:** Assignment 1 - Markdown Buddy  
 **Date:** December 18, 2026
-
-## AI Assistance Declaration
-
-**AI Assistance Declaration:** I used ChatGPT
-to assist with documentation, Markdown formatting,
-R code generation, troubleshooting, and reflection
-organization. Details of the AI assistance are
-documented in [Appendix.md](Appendix.md).
-I reviewed the outputs and verified the analysis
-results independently.
 
 ## Experience Using AI
 
