@@ -5,9 +5,25 @@ date: "2026-12-18"
 output: html_document
 ---
 
-**AI Assistance Declaration:** ChatGPT (GPT-6.2, December 18, 2026) was used to assist with documentation, Markdown formatting, R syntax examples, and troubleshooting. Prompts and verification procedures are documented in Appendix.md.
+**AI Assistance Declaration:** I used ChatGPT
+(GPT-6.2, December 18, 2026) for documentation,
+R code generation assistance, Markdown formatting,
+report organization, and troubleshooting.
 
-## Project Overview
+**Prompts used:** See [Appendix.md](Appendix.md)
+for the complete AI prompt log and key responses.
+
+**Verification:** Primary calculations were performed
+in Google Sheets, independently cross-checked in
+RStudio, and verified through manual calculator
+spot-checks.
+
+All final calculations are done by myself.
+I am responsible for the accuracy and originality
+of this work.
+
+
+## Purpose and Project Overview
 
 This project analyzes monthly sales revenue using R. It focuses on summarizing sales performance, identifying revenue trends, and presenting financial information through data visualization.
 
@@ -21,7 +37,7 @@ This project was developed for BDA400 - Data Science Tools and Techniques, Assig
 - Demonstrate effective R Markdown documentation.
 - Verify results using Google Sheets and RStudio.
 
-## Dataset Description
+## Inputs and Dataset Description
 
 The project uses synthetic sales data covering January to June. No actual customer or confidential business information is included.
 
@@ -37,6 +53,7 @@ The project uses synthetic sales data covering January to June. No actual custom
 - dplyr
 - ggplot2
 - rmarkdown
+- knitr
 
 ## Methodology
 
@@ -68,9 +85,12 @@ source("sales_analysis.R")
 knitr::kable(sales)
 ```
 
-## Analysis Results
+## Outputs and Analysis Results
 
-The following results were generated in RStudio and compared with Google Sheets.
+The primary calculations were performed in Google
+Sheets and independently cross-checked using RStudio.
+Manual calculator spot-checks were also performed
+to verify the accuracy of the results.
 
 | Description | Google Sheets | RStudio |
 |---|---:|---:|
@@ -116,12 +136,22 @@ The project demonstrates how R can be used to summarize and visualize monthly sa
 
 ## AI Assistance Disclosure
 
+**Tool:** ChatGPT (GPT-6.2)
+
+**Date:** December 18, 2026
+
 AI assistance was used for:
 
 - Documentation structure and organization.
 - Markdown formatting and syntax.
-- R syntax examples.
+- R code generation assistance.
+- R Markdown report formatting.
 - Troubleshooting errors.
 - Documentation of verification procedures.
 
-The author is responsible for reviewing the content, independently verifying the calculations, and ensuring compliance with the assignment requirements.
+The complete AI prompt log and key responses
+are documented in [Appendix.md](Appendix.md).
+
+All final calculations are done by myself.
+I am responsible for the accuracy and originality
+of this work.
