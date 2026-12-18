@@ -1,14 +1,23 @@
-# AI Assistance Declaration:
+# AI Assistance Declaration
 # Tool: ChatGPT (GPT-6.2)
 # Date: December 18, 2026
-# Purpose: Documentation, Markdown formatting,
-# R code drafting assistance, and troubleshooting.
-# Prompts: See Appendix.md for the complete prompt log.
-# Verification: Google Sheets, RStudio, and manual
-# calculator spot-checks.
-# All final calculations were independently verified.
+#
+# AI was used for R code generation assistance,
+# documentation, formatting, and troubleshooting.
+#
+# Prompts used:
+# See Appendix.md for the complete AI prompt log
+# and key responses.
+#
+# Verification:
+# Primary calculations were performed in Google Sheets.
+# Results were independently cross-checked in RStudio.
+# A manual calculator spot-check was also performed.
+#
+# All final calculations are done by myself.
 # I am responsible for the accuracy and originality
 # of this work.
+
 
 # Project: Monthly Sales Revenue Analysis
 # Author: Liezel Maglangit
