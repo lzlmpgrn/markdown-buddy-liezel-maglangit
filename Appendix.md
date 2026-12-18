@@ -1,0 +1,158 @@
+# Appendix - AI Assistance and Verification
+
+**Author:** Liezel Maglangit  
+**Course:** BDA400 - Data Science Tools and Techniques  
+**Assignment:** Assignment 1 - Markdown Buddy  
+**Date:** December 18, 2026
+
+## 1. AI Tool Information
+
+- Tool: ChatGPT
+- Model: GPT-6.2
+- Date accessed: December 18, 2026
+- Purpose: Documentation drafting, Markdown formatting, R syntax assistance, and troubleshooting.
+
+## 2. AI Prompts and Response Summaries
+
+### Prompt 1: README Structure
+
+**Prompt:**
+
+Explain what sections a good GitHub README for an R data analysis project should include.
+
+**Response Summary:**
+
+ChatGPT suggested organizing the README into sections covering the project overview, objectives, dataset description, requirements, installation, example code, expected outputs, and author information.
+
+### Prompt 2: Markdown Formatting
+
+**Prompt:**
+
+Revise the sections list so it’s concise and uses Markdown headers and bullet formatting.
+
+**Response Summary:**
+
+ChatGPT provided a structured Markdown format using headings, bullet points, numbered lists, and code blocks to improve readability.
+
+### Prompt 3: Markdown Syntax Verification
+
+**Prompt:**
+
+Check the Markdown syntax for correctness and readability.
+
+**Response Summary:**
+
+ChatGPT reviewed the documentation structure and suggested improvements to Markdown formatting and readability.
+
+### Prompt 4: R Syntax Assistance
+
+**Prompt:**
+
+Write all the R syntax for step 5 so I can just paste it.
+
+**Response Summary:**
+
+ChatGPT provided R syntax examples to assist with the sales revenue analysis. The code was reviewed and tested in RStudio.
+
+### Prompt 5: Additional R Calculations
+
+**Prompt:**
+
+Write all script for 4-6.
+
+**Response Summary:**
+
+ChatGPT provided additional R syntax for calculating average revenue, identifying the highest and lowest revenue, and creating a monthly sales visualization.
+
+## 3. Troubleshooting and Corrections
+
+### Error 1: Unexpected Symbol
+
+**Issue:**
+
+The data frame statement was executed without its final closing parenthesis.
+
+**Correction:**
+
+The complete data frame statement was executed again.
+
+**Result:**
+
+The dataset was successfully created with six observations and two variables.
+
+### Error 2: Object Not Found
+
+**Issue:**
+
+RStudio displayed the following error:
+
+`Error: object 'sales_plot' not found`
+
+**Correction:**
+
+The ggplot visualization was assigned to the `sales_plot` variable before calling `print(sales_plot)`.
+
+**Result:**
+
+The monthly sales revenue bar chart was successfully generated.
+
+## 4. Independent Verification
+
+The numerical calculations were performed using Google Sheets and cross-checked using RStudio.
+
+| Calculation | Google Sheets Formula | R Function |
+|---|---|---|
+| Total Revenue | SUM(B2:B7) | sum() |
+| Average Revenue | AVERAGE(B2:B7) | mean() |
+| Highest Revenue | MAX(B2:B7) | max() |
+| Lowest Revenue | MIN(B2:B7) | min() |
+
+### Verification Results
+
+| Description | Google Sheets | RStudio | Status |
+|---|---:|---:|---|
+| Total Revenue | 98,000.00 | 98,000.00 | Matched |
+| Average Revenue | 16,333.33 | 16,333.33 | Matched |
+| Highest Revenue | 21,000.00 | 21,000.00 | Matched |
+| Lowest Revenue | 12,000.00 | 12,000.00 | Matched |
+
+All four calculated values matched across both platforms.
+
+## 5. Documentation Verification
+
+The following verification activities were completed:
+
+- Reviewed Markdown formatting using GitHub Preview.
+- Executed the R script in Posit Cloud.
+- Confirmed that the dataset contained six observations.
+- Compared numerical results with Google Sheets.
+- Visually inspected the monthly sales bar chart.
+- Successfully knitted the R Markdown document into an HTML report.
+- Reviewed the generated HTML report for readability and formatting.
+
+## 6. Verification Evidence
+
+The following screenshots provide supporting evidence:
+
+- GitHub README preview.
+- Google Sheets revenue calculations.
+- RStudio dataset and calculated results.
+- RStudio monthly sales revenue bar chart.
+- Successfully generated R Markdown HTML report.
+
+## 7. Changes Made to AI-Generated Content
+
+- Adapted the documentation to the monthly sales revenue analysis project.
+- Corrected R syntax and execution errors.
+- Assigned the visualization to the appropriate variable.
+- Included independently verified numerical results.
+- Added project-specific verification procedures.
+- Reviewed the final Markdown and HTML formatting.
+
+## 8. AI Assistance and Academic Integrity
+
+AI was used as a supporting tool for documentation, formatting, programming assistance, and troubleshooting.
+
+The author reviewed and tested the suggested code, verified the numerical results using Google Sheets, and reviewed the generated documentation.
+
+The author accepts responsibility for the accuracy, originality, and completeness of the final submission.
