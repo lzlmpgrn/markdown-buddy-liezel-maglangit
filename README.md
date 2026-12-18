@@ -1,3 +1,22 @@
+**AI Assistance Declaration:** I used ChatGPT
+(GPT-6.2, December 18, 2026) for documentation,
+Markdown formatting, R code generation assistance,
+and troubleshooting.
+
+**Prompts used:** See [Appendix.md](Appendix.md)
+for the complete AI prompt log and key responses.
+
+**Verification:** Primary calculations were performed
+in Google Sheets, independently cross-checked in
+RStudio, and verified through manual calculator
+spot-checks.
+
+All final calculations are done by myself.
+I am responsible for the accuracy and originality
+of this work.
+
+---
+
 # Monthly Sales Revenue Analysis Using R
 
 **Author:** Liezel Maglangit  
@@ -210,21 +229,6 @@ Future improvements to this project may include:
 - Comparing actual revenue against budgeted revenue.
 - Creating an interactive sales dashboard.
 - Applying forecasting techniques to estimate future revenue.
-
-## AI Assistance Disclosure
-
-ChatGPT was used to assist with:
-
-- Project documentation and organization.
-- Markdown formatting and syntax.
-- R programming syntax examples.
-- R Markdown report structure.
-- Troubleshooting coding errors.
-- Documentation of verification procedures.
-
-AI-generated suggestions were reviewed and tested in RStudio. The calculated results were cross-checked using Google Sheets.
-
-Additional information about AI usage, prompts, and verification procedures is available in [Appendix.md](Appendix.md).
 
 ## Reflection
 
