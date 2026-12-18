@@ -1,6 +1,3 @@
-
-**AI Assistance Declaration:** I used ChatGPT (GPT-6.2, December 18, 2026) for documentation drafting, Markdown formatting, project organization, R syntax assistance, and troubleshooting. Prompts are documented in Appendix.md. Verification was performed using Google Sheets and RStudio, and all four calculated results matched across both platforms. I am responsible for reviewing the content and ensuring the accuracy and originality of my work.
-
 # Monthly Sales Revenue Analysis Using R
 
 **Author:** Liezel Maglangit  
@@ -126,7 +123,10 @@ rmarkdown::render("sales_analysis.Rmd")
 
 ## Analysis Results
 
-The following results were calculated using RStudio and independently cross-checked using Google Sheets.
+The primary calculations were performed using
+Google Sheets and independently cross-checked
+using RStudio. A manual calculator spot-check
+was also performed to verify the results.
 
 | Description | Google Sheets | RStudio | Verification |
 |---|---:|---:|---|
@@ -260,3 +260,73 @@ BDA400 - Data Science Tools and Techniques
 Assignment 1 - Markdown Buddy
 
 December 18, 2026
+
+## License
+
+This project was developed for educational purposes
+as part of BDA400 - Data Science Tools and Techniques.
+
+No separate open-source license has been granted.
+
+## AI Assistance Disclosure
+
+### AI Tool Used
+
+- Tool: ChatGPT
+- Model: GPT-6.2
+- Date: December 18, 2026
+
+### Purpose of AI Assistance
+
+- Project documentation and organization.
+- Markdown drafting and formatting.
+- R code generation assistance.
+- R Markdown report structure.
+- Troubleshooting RStudio errors.
+- Documentation refinement and verification procedures.
+
+### Main Prompts Used
+
+1. Explain what sections a good GitHub README
+   for an R data analysis project should include.
+2. Revise the sections list so it is concise and
+   uses Markdown headers and bullet formatting.
+3. Check the Markdown syntax for correctness
+   and readability.
+4. Write all the R syntax for step 5 so I can
+   just paste it.
+5. Write all script for 4-6.
+6. Can you rewrite all README.md including all that?
+7. Review files if all compliant.
+
+### Changes Made After Reviewing AI Outputs
+
+- Refined the README structure and formatting.
+- Corrected R syntax and execution errors.
+- Assigned the sales visualization to the
+  appropriate variable.
+- Reviewed and tested the R script in RStudio.
+- Verified numerical results using Google Sheets
+  and manual calculator spot-checks.
+- Compared the README structure with the dplyr
+  GitHub repository.
+- Improved installation and usage documentation.
+- Expanded the appendix to document AI assistance
+  and verification procedures.
+
+### Verification and Responsibility
+
+The analysis results were checked using Google
+Sheets, RStudio, and manual verification.
+
+The Markdown documentation was reviewed using
+GitHub Preview, and the R Markdown report was
+successfully knitted into HTML.
+
+The complete AI prompt log, key responses,
+troubleshooting details, and verification methods
+are documented in [Appendix.md](Appendix.md).
+
+I acknowledge the use of AI-generated code
+assistance and accept responsibility for the
+accuracy and originality of my submission.
